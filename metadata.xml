@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>U Shall Not Pause - No Cheat mode</name>
+    <directory>nocheat</directory>
+    <id>3553013214</id>
+    <description>Pause button and [Rep only]Console button are DISABLED !
+DISABLED pause on lost focus .
+Press Escape will fadeout to menu .
+
+暂停和[仅忏悔]控制台按键被禁用！
+禁用失去焦点时暂停游戏。
+按下Esc键会返回菜单界面。</description>
+    <version>1.1</version>
+    <visibility>Public</visibility>
+    <tag id="Lua"/>
+    <tag id="Hazards"/>
+    <tag id="Tweaks"/>
+    <tag id="Removals"/>
+</metadata>
